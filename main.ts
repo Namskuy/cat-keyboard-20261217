@@ -1,8 +1,10 @@
 // Deny Everything — cat on keyboard, gate: PNG <=1 MiB, <=1024x1024.
-// Twist: caught red-pawed with a keycap stuck to her cheek and gibberish
-// glowing on the monitor, she points accusingly at the computer mouse.
-// The mouse, sweating, knows exactly how this trial ends. Deny
-// everything, blame the only other suspect in the room.
+// Tier-check v2: one focus, close-up. A tuxedo cat sprawls across
+// the keyboard with one paw still planted on the big red key and
+// the other raised in a toe-beans "not me", three loose keycaps
+// stuck to her chest as evidence, monitor squiggle with no letters.
+// The denial is the body language; the paw on the key is the joke.
+// Thumbnail test: face, raised paw, red key read at 160px.
 import { copyFileSync, mkdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -17,3 +19,4 @@ if (head.toString("hex") !== "89504e470d0a1a0a") throw new Error("entry.png is n
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
 copyFileSync(src, join(outDir, "entry.png"));
+console.log(`cat-keyboard: ${bytes} bytes written to ${outDir}`);
