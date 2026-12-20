@@ -1,10 +1,10 @@
 // Deny Everything — cat on keyboard, gate: PNG <=1 MiB, <=1024x1024.
-// Tier-check v2: one focus, close-up. A tuxedo cat sprawls across
-// the keyboard with one paw still planted on the big red key and
-// the other raised in a toe-beans "not me", three loose keycaps
-// stuck to her chest as evidence, monitor squiggle with no letters.
+// Tier-check 22:15 v3: orange tabby sits squarely ON a lettered
+// keyboard, one paw on the red key, other raised "stop / not me",
+// one L keycap stuck to his forehead, tail on the spacebar, monitor
+// showing three sparse rows of typed gibberish.
 // The denial is the body language; the paw on the key is the joke.
-// Thumbnail test: face, raised paw, red key read at 160px.
+// Thumbnail test: cat on keyboard, raised paw, gibberish read at 160px.
 import { copyFileSync, mkdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";

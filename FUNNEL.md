@@ -87,3 +87,9 @@ thumb160.png + grayscale.png untuk cek parent/Verifier.
 Gate campaign ini gambar, bukan teks: entry.txt hanya judul draft,
 bukan deliverable. Parent: verifier visual + sim + bundle + submit;
 jangan timpa bila board berubah masuk top 10 sebelum submit.
+
+## Tier-check 22:15 WIB 20 Des 2026 — v3
+Control v2 counts final R3, far outside top 10. Antigravity 429, no verdict.
+Three real renders plus control, pairwise both orders, independent visual Verifier PASS.
+New image 1024x1024, 595721 bytes: cat literally on lettered keyboard, gibberish monitor, prim denial face, single L keycap evidence.
+Beats control on judge criteria 1 and 4, where control lay behind unlettered keys with a squiggle screen.
